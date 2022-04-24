@@ -63,7 +63,7 @@ There are several commands to be aware of after changes :
 * sqlmigrate: shows the SQL statements for the migration
 
 
-The process of migration:
+##### The process of migration:
 
 After a change to model:
 ```
