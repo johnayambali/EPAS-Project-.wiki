@@ -40,3 +40,16 @@ Project Structure
 
 
 ------------------
+
+## Forms
+## Views
+## Models
+## Tests
+## URLs
+## Templates
+
+## Migrations
+See Database section of this wiki
+
+## manage.py
+See installation section of this wiki
