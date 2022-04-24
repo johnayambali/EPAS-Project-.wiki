@@ -1,6 +1,7 @@
 # Database
 
-Django is a full stack environment that allows for database creation and management. Django allows use of external DBMS such as postgres, mySQL, mangoDB, and itself runs on SQLite. SQLite is the underlying database system used in Django. Django has what is called an object-relational mapper which enables interaction with the database. Django uses Models to model tables and relations in a database. And ORM is used to query said models and allows for sql like queries using python functionality. 
+Django is a full stack environment that allows for database creation and management. Django allows use of external DBMS such as postgres, mySQL, mangoDB, and itself runs on SQLite. 
+SQLite is the underlying database system that was chosen due to its ease of use especially in development. Django has what is called an object-relational mapper which enables interaction with the database. Django uses Models to model tables and relations in a database. And ORM is used to query said models and allows for sql like queries using python functionality. Eventually once deployment occurs a move to a a more powerful database might be required which shouldn't be a difficult task as the schema and models and well-defined.
 
 ## Schema
 
