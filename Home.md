@@ -1,4 +1,7 @@
-Welcome to the EPAS-Project- wiki!
+#Welcome to the EPAS-Project- wiki!
+
+
+##Overview
 
 The Exciting Project Access System or EPAS is a system that provides a platform for project allocation and management for courses at the University of Ottawa. EPAS is a system that allows for students, professors, and external project providers to contribute to project- based courses.  The EPAS project started as a previous semester project for a software requirements engineering class, SEG 3101. The students were tasked with producing software requirements specifications for a potential EPAS system, but not implementation. A team of final year computer science students were then tasked with bringing this system to life via a minimum viable product implementation as their CSI 4900 Honours project.
 
