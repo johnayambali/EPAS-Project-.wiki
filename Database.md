@@ -5,7 +5,7 @@ SQLite is the underlying database system that was chosen due to its ease of use 
 
 ## Schema
 
-For the EPAS system the database starts of with a schema that outlines all the needed tables for a system that deals with many kinds. An UML was used to model the diagram. The schema went through various changes from the start. The main priority was modelling the user types, the project, the application and linking them together. 
+For the EPAS system the database starts of with a schema that outlines all the needed tables for a system that deals with many kinds. An UML class diagram was used to model the diagram. The schema went through various changes since the start. The main priority was modelling the user types, the project, the application and linking them together. 
 
 ###### Schema Diagram V.1 
 
