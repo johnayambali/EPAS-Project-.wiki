@@ -74,5 +74,5 @@ Read the output to show what had changed in your model. Once its all up to date 
 ```
 
 
-Once done changes are made and commited to a migration file which are easily accessible and be compared to previous migrations through the Django generated names. 
+Once done changes are made and committed to a migration file which are easily accessible and be compared to previous migrations through the Django generated names. 
 	
