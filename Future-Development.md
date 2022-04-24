@@ -1,1 +1,70 @@
 # Future Development
+
+# Current Functionality
+
+## All Users
+**View Profile**
+
+**Update Profile**
+
+**Filter projects by course**
+
+## Professor
+**View student proposed projects**
+
+**View corporate proposed projects**
+
+**Add tags to project**
+
+**Activate/Deactivate project**
+
+**Allow a project to be available in multiple courses**
+
+
+## Student
+
+**Upload Additional Documents for Application**
+
+**Propose their own project**
+
+
+## Corporate Account
+
+**Propose their own project**
+
+## Program Director
+A program director who is also a professor also has all the same functionalities as a regular professor. Below is just what functionality they should have on top of being a professor.
+
+**Approve Student Proposed Projects**
+
+**Approve Corporate Proposed Projects**
+
+## System
+**Offer Multiple Courses**
+
+**Add course table**
+
+
+## Logic
+
+## Notifications
+
+**Student**
+* When application decision has been made
+* When project match has been approved
+* When decision on project proposal is made
+
+**Professor**
+* When new application has been received
+* When student has accepted offer
+* When student has declined offer
+* When project should be deleted/reviewed at end of semester
+* When project match has been approved
+
+**Program Director**
+* When project match is waiting approval
+* When student proposed project is waiting approval
+* When corporate proposed project is waiting approval
+
+**Corporate Account**
+* When decision on project proposal is made
