@@ -45,5 +45,12 @@ The list of all current requirements for EPAS, their priority level, and their c
 * The EPAS shall not allow students to view the profile of other students
 
 ## State diagram
+![image](https://user-images.githubusercontent.com/35707253/164953471-cdd71cf5-74dd-4e85-b66e-3313b77e9c17.png)
 ## User stories
+* As a bachelor student, I want to have a single location to upload my resume to
+* As a master's student, I want to be able to filter projects to those applicable to my degree
+* As a program supervisor, I want to be able to view a list of all projects under my supervision
+* As an employer with projects, I want to be able to see a list of courses looking for external projects 
+* As a program director, I want to be able to review all projects posted by my professors
+* As a bachelor student , I want to be able to click a single button to apply for projects that interest me
 ## Django resources
