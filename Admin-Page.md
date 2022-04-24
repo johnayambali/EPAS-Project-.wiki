@@ -1,4 +1,3 @@
-# Admin Page
 ## About
 Amongst the many features Django framework offers, the admin page is one of them. It is a useful tool to view all entries in the synched database, modify them or add new ones.
 
