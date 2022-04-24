@@ -7,7 +7,12 @@ The EPAS project is currently run fully locally. Commands such as `py manage.py 
 Future instalment for the servers are planned to join the EPAS project directly to the Univeristy of Ottawa servers. This requires authorization from the IT department of UOttawa which has not yet been granted. Once the EPAS project gets hosted by the University of Ottawa, it will make use of the server's infrastructure to be made accessible to the student and professors of the establishment. Additionally potential features could be added such as official UOttawa authentication and so on.
 
 ## Forms
-Django makes use of html independent forms that have been implemented throughout the system. 
+Django makes use of forms that have been implemented throughout the system. 
+
+The primary forms used are the Login/Signup forms, the Project creation forms and the application forms
+
+## Database
+For information on databases, please view the following page
 
   
 
