@@ -3,33 +3,21 @@
 ## Requirements
 Listed below are the requirements that have been identified by the EPAS team.
 
-The list of all current requirements for EPAS, their priority level, and their current statuses can be found [here](https://docs.google.com/spreadsheets/d/1eUia4jc1jXhTPaG2HeWMrTVnsAyq0X1v3ZeDc9jpico/edit?usp=sharing)
+The list of all current requirements for EPAS, their priority level, and their current statuses can be found [here](https://docs.google.com/spreadsheets/d/1eUia4jc1jXhTPaG2HeWMrTVnsAyq0X1v3ZeDc9jpico/edit?usp=sharing). As the project evolves, new requirements can also be added to this list.
 
-### Current EPAS Requirements
-* The system shall allow students to apply for specific projects.
+### EPAS Requirements Still to be Done
 * The system shall allow students to upload their resume to their profile page.
-* The system shall not allow applications to a project when it is no longer available.
 * The system shall allow the project managers to define start dates for their project(s).
 * The system shall allow the project managers to define end dates for their project(s).
 * The system shall allow organizations to view a student's CGPA.
 * The system shall notify students once their project application is successful.
 * The system shall allow the program director to approve projects.
-* The system shall provide the means for external employers to submit project proposals.
 * The system shall allow the program director to approve project proposals submitted from external employers -
 * The system shall remove all applications for other projects when students have been selected for one.
-* The system shall allow project managers to specify the required language fluencies for the project.
-* The system shall allow project managers to update their existing projects.
-* The system shall show a list of all currently available projects.
 * The system shall provide a list of supervisors with criteria for projects they are willing to supervise.
-* The system shall allow proposers of projects to specify a description.
-* The system shall allow proposers of projects to specify a general skill set required.
-* Allow all users to create an account
 * Allow project owners to download a list of all applicant resumes
-* Person proposing project includes general description and skill set needed (part of template)
-* The EPAS shall allow students to be registered in one project per course
 * The EPAS shall allow students to search for professors available to supervise their own projects
 * The EPAS shall allow professors to indicate whether they will be available to supervise student proposed projects
-* The EPAS shall not allow students to view the profile of other students
 * The system shall automatically send the grades of the students to the academic advisor upon the project's completion.
 * Set project deliverables and milestones
 * When entering grades for students, they will be sent to the correct member of faculty for approval without requiring additional input from the supervisor
@@ -41,6 +29,20 @@ The list of all current requirements for EPAS, their priority level, and their c
 * Provide professors with a standard marking scheme
 * Display the salary that comes with a position on the project
 * The system shall allow users to sign in through the University of Ottawa's default login system.
+* The system shall allow project managers to specify the required language fluencies for the project.
+* Person proposing project includes general description and skill set needed (part of template)
+
+### Completed EPAS Requirements
+* The system shall allow students to apply for specific projects.
+* The system shall not allow applications to a project when it is no longer available.
+* The system shall provide the means for external employers to submit project proposals.
+* The system shall allow project managers to update their existing projects.
+* The system shall show a list of all currently available projects.
+* The system shall allow proposers of projects to specify a description.
+* The system shall allow proposers of projects to specify a general skill set required.
+* Allow all users to create an account
+* The EPAS shall allow students to be registered in one project per course
+* The EPAS shall not allow students to view the profile of other students
 
 ## State diagram
 ## User stories
