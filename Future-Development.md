@@ -1,7 +1,5 @@
 # Future Development
 
-# Current Functionality
-
 ## All Users
 **View Profile**
 
