@@ -15,4 +15,7 @@ The EPAS system was built using the python framework Django. Django is a full-st
 
 
 
+## Installation
+For information on how to run and install Django, please view the following page: [Installation](https://github.com/johnayambali/EPAS-Project-/wiki/Installation)
+
 
