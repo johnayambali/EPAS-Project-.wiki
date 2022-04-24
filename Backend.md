@@ -12,7 +12,7 @@ Django makes use of forms that have been implemented throughout the system.
 The primary forms used are the Login/Signup forms, the Project creation forms and the application forms
 
 ## Database
-For information on databases, please view the following page 
+For information on databases, please view the following page: [Database](https://github.com/johnayambali/EPAS-Project-/wiki/Database)
 
   
 
