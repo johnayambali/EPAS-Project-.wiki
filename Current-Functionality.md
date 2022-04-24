@@ -60,3 +60,6 @@ A program director who is also a professor also has all the same functionalities
 
 **Once Project is marked as completed, it is removed from Students project list**
 
+## Internationalization
+
+
