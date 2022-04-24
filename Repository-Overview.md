@@ -11,6 +11,8 @@ Project Structure
         │   ├── urls.py                             <- URLs for user functions
         │   └── wsgi.py                             <- WSGI config for epas project.
         │       
+        ├── locale                                  <- Folder containing translations for internationalization
+        │       
         ├── projectListing
         │   ├── migrations                          <- Folder containing database migrations for changes to project listing model
         │   ├── static                              <- Folder containing CSS
