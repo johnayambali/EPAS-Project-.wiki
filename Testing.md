@@ -2,7 +2,8 @@
 
 Automotive unit testing was the extent of the testing done on the EPAS. The automotive unit testing went over the urls, views, models, and forms. More complex testing for functionality an integration will be need to be required as more development occurs. 
 
-Testing in Django is extensive and includes unit, integral, and functional. Django’s unit tests use a Python standard library module: unittest. This module defines tests using a class-based approach. The tests are located in the test.py. But for the testing a separate directory was created to test the forms, views, url, and models separately. Below is a snippet of testing the form, specifaccly the project form. This unit test, tests whether the form is valid, using the values coded or if there are no values.  
+Testing in Django is extensive and includes unit, integral, and functional. Django’s unit tests use a Python standard library module: unittest. This module defines tests using a class-based approach. The tests are located in the test.py file normally but for the unit tests for the EPAS are located in the tests folder under ./projectListng/tests. 
+Below is a snippet of testing the form, specifically the project form. Theres's also a how-to-run and how results are interpreted This unit test, tests whether the form is valid, using the values coded or if there are no values.  
 
 
 ## Running Tests 
