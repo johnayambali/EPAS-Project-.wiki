@@ -233,18 +233,44 @@ This file contains 4 base models which are listed below.
 [User](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/models.py#L9)
 
 A model used for all users of the system. Subclasses of user have also been created including Student, Professor, and Program Director. 
+The attributes are based on the AbstractUser type in Django.
 
 [Post](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/models.py#L111)
 
-A model used to represent the project instance.
+A model used to represent the project instance. The current attributes are as follow:
+* title
+* description
+* date_posted
+* professor
+* student
+* desiredNumStudents
+* maxNumStudents
+* minTermLength
+* maxTermLength
+* relatedProgram
+* course
+* active
+* isApproved
+* completed
 
 [Application](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/models.py#L142)
 
-A model used to represent the student application instance.
+A model used to represent the student application instance. The current attributes are as follow:
+* student
+* project
+* appDetails
+* applicationStatus
+* offerStatus 
+* isApproved
 
 [MyDocuments](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/models.py#L183)
 
-A model used to represent the documents a student can upload.
+A model used to represent the documents a student can upload. The current attributes are as follow:
+* student 
+* resumeFile 
+* transcriptFile 
+* linkedinURl 
+
 
 ***
 ## URLs
