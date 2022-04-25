@@ -12,6 +12,13 @@
 ## All Users
 ### Register
 
+Currently, the EPAS allows users to create an account and register for the EPAS. This is how accounts are created for EPAS at the moment, and may be changed. When a user is not logged in, they will see a sign up button in the navigation bar. By clicking on this, they will be redirected to a registration page where they will be asked to sign up and fill in some mandatory fields. If all of the fields are valid, the user will have successfully created their account.
+
+This function is visualized below.
+
+![Registration1](https://github.com/johnayambali/EPAS-Project-/blob/4c75f4e3f564abaa14d422e30329573ba60bed63/epas/epas/WikiScreenShots/AllUsers/Registration/Registration1.png)
+![Registration1](https://github.com/johnayambali/EPAS-Project-/blob/4c75f4e3f564abaa14d422e30329573ba60bed63/epas/epas/WikiScreenShots/AllUsers/Registration/Registration2.png)
+
 Current Code for Registration:
 * Code for registration _form_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/users/forms.py#L5).
 
@@ -24,6 +31,16 @@ Current Code for Registration:
 ***
 
 ### Login/Logout
+
+The EPAS allows users to login and logout of their account. 
+
+When a user is logged out, they are able to see a login button in the navigation bar. When this button is clicked they are redirected to the login page, which is visualised below. If their credentials are correct, then they will be logged in to their account.
+
+![Login](https://github.com/johnayambali/EPAS-Project-/blob/4c75f4e3f564abaa14d422e30329573ba60bed63/epas/epas/WikiScreenShots/AllUsers/Login_Logout/Login.png)
+
+When a user is logged in, they are able to see a logout button in the navigation bar. When this button is clicked, they will be redirected to a logout page, as shown below.
+
+![Logout](https://github.com/johnayambali/EPAS-Project-/blob/4c75f4e3f564abaa14d422e30329573ba60bed63/epas/epas/WikiScreenShots/AllUsers/Login_Logout/Logout.png)
 
 Current Code for Login/Logout:
 
@@ -38,6 +55,12 @@ Current Code for Login/Logout:
 ***
 
 ### View currently available projects
+
+There is a page that allows users to view a list of all available projects. This page displays the project title, decription, and a few other important attributes about the project. All users will see a view project button that can be clicked on to see more information about the project. If a student is logged in and has already applied for the project, they will see a view application button. If a professor is logged in, they will see an edit project button below projects that are their own.
+
+This page is visualized below.
+
+![Logout](https://github.com/johnayambali/EPAS-Project-/blob/4c75f4e3f564abaa14d422e30329573ba60bed63/epas/epas/WikiScreenShots/AllUsers/ViewProjects/ViewProjects.png)
 
 Current Code for Find Projects:
 * Code for home _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/home.html).
