@@ -427,6 +427,19 @@ See [front end](https://github.com/johnayambali/EPAS-Project-/wiki/Frontend) sec
 See [testing](https://github.com/johnayambali/EPAS-Project-/wiki/Testing) section of this wiki for more information on how tests have been run on EPAS.
 
 ### Tests File Location
+    └── epas                               
+        ├── epas
+        ├── locale                                  
+        ├── projectListing
+        │   ├── ...
+        │   ├── tests                               <- Folder containing tests for project listing pages
+        │   └── ...
+        │
+        ├── users    
+        ├── db.sqlite3                      
+        └── manage.py   
+
+There is currently one tests folders in EPAS. It is located in the projectListing folder.                           
 
 ## Migrations
 See [database](https://github.com/johnayambali/EPAS-Project-/wiki/Database) section of this wiki for more information on how migrations are done on EPAS.
