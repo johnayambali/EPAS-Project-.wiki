@@ -206,6 +206,47 @@ This view renders the users profile using the HTML code found in users/profile.h
 ## Models
 See [database](https://github.com/johnayambali/EPAS-Project-/wiki/Database) section of this wiki for more information on what models in Django are.
 
+A Django model is the single, definitive source of information about your data. It contains the essential fields and behaviors of the data you’re storing. It is similar to tables in databases stored in sql. You define the table and the attributes associated with in. For more information of Django models, click [here](https://docs.djangoproject.com/en/4.0/topics/db/models/).
+
+### Models File Location
+
+    └── epas                               
+        ├── epas
+        ├── locale         
+        ├── projectListing
+        │   ├── ...
+        │   ├── models.py                           <- Models for project listing pages
+        │   └── ...
+        │
+        ├── users    
+        ├── db.sqlite3                             
+        └── manage.py                              
+
+There is currently a single models.py file being used and it is located in the projectListing folder.
+
+***
+
+[**projectListing/models.py**](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/models.py)
+
+This file contains 4 base models which are listed below.
+
+[User](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/models.py#L9)
+
+A model used for all users of the system. Subclasses of user have also been created including Student, Professor, and Program Director. 
+
+[Post](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/models.py#L111)
+
+A model used to represent the project instance.
+
+[Application](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/models.py#L142)
+
+A model used to represent the student application instance.
+
+[MyDocuments](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/models.py#L183)
+
+A model used to represent the documents a student can upload.
+
+***
 ## URLs
 
 ## Templates
