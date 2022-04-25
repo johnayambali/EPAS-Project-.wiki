@@ -9,23 +9,32 @@ Login and create account through Uottawa authentication system for secure connec
 Display detailed user information. Allows student to link resume and Linkedin url
 
 **Update Profile**
+Allows user to update profile information
 
 **Filter projects by course**
+Add a filter in home page to filter the displayed project by the course number
 
 **Filter projects by tags**
+Add a filter in home page to filter the displayed project by tags
 
 ## Professor
 **View student proposed projects**
+Add a new view containing a list of the student's proposed projects
 
 **View corporate proposed projects**
+Add a new view containing a list of the corporate proposed projects
 
 **Add tags to project**
+Add a field in the project creation form or update form that allows to add predefined tags to projects
 
 **Activate/Deactivate project**
+Add an option in My Project tab to activate/deactivate a project
 
 **Allow a project to be available in multiple courses**
+Add an option in the project creation form or update form to add multiple courses to a project
 
 **Download excel of all applications**
+Add an option to download an excel file for all project applications
 
 
 ## Student
