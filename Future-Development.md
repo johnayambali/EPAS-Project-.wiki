@@ -6,6 +6,7 @@
 Login and create account through Uottawa authentication system for secure connection and automatic role assignment
 
 **View Profile**
+Display detailed user information. Allows student to link resume and Linkedin url
 
 **Update Profile**
 
