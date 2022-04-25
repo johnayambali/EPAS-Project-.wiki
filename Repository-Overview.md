@@ -10,7 +10,7 @@
 * [Templates Overview](#templates)
 * [Tests Overview](#tests)
 * [Migrations Overview](#migrations)
-* [manage.py overview](#managepy)
+* [manage.py Overview](#managepy)
 
 ## Project Structure
 ------------------
@@ -426,8 +426,38 @@ See [front end](https://github.com/johnayambali/EPAS-Project-/wiki/Frontend) sec
 ## Tests
 See [testing](https://github.com/johnayambali/EPAS-Project-/wiki/Testing) section of this wiki for more information on how tests have been run on EPAS.
 
+### Tests File Location
+
 ## Migrations
 See [database](https://github.com/johnayambali/EPAS-Project-/wiki/Database) section of this wiki for more information on how migrations are done on EPAS.
 
+### Migrations File Location
+
+    └── epas                               
+        ├── epas
+        ├── locale                                 
+        ├── projectListing
+        │   ├── migrations                          <- Folder containing database migrations for changes to project listing model
+        │   └── ...
+        │
+        ├── users    
+        │   ├── migrations                          <- Folder containing database migrations for changes to user models
+        │   └── ...
+        │
+        ├── db.sqlite3                           
+        └── manage.py                              
+
+There are currently two migrations folders in EPAS. One is located in the projectListing folder and the other is located in the users folder.
+
 ## manage.py
 See [installation](https://github.com/johnayambali/EPAS-Project-/wiki/Installation) section of this wiki for more information on what the manage.py file does for EPAS.
+
+### manage.py File Location
+
+    └── epas                               
+        ├── epas
+        ├── locale                                      
+        ├── projectListing
+        ├── users    
+        ├── db.sqlite3                              
+        └── manage.py                               <- Configuration file for EPAS
