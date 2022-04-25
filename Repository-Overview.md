@@ -297,29 +297,114 @@ Django uses urls.py files to store url definitions.
 There are currently 2 urls.py files being used and they are located in the projectListing folder and the epas folder.
 
 ***
-[**projectListing/urls.py**]()
+[**projectListing/urls.py**](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py)
 
 This file contains 19 different url definitions which are listed below.
 
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
+[projectListing-home](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L9)
+
+This url definition defines the url for displaying the home page, or the view projects page. It is rendered using the view home and has the path ''.
+
+[projectListing-profile](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L10)
+
+This url definition defines the url for displaying the profile page of the user. It is rendered using the view profile and has the path 'profile/'.
+
+[projectListing-homeDirector](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L11)
+
+This url definition defines the url for displaying the home page of the program director. It is rendered using the view homeDirector and has the path 'approval/'.
+
+[projectListing-myprojects](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L12)
+
+This url definition defines the url for displaying the my projects page for students. It is rendered using the view myprojects and has the path 'myprojects/'.
+
+[projectListing-applications](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L13)
+
+This url definition defines the url for displaying the my applications page for students. It is rendered using the view applications and has the path 'applications/'.
+
+[post-create](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L14)
+
+This url definition defines the url for displaying the add project page. It is rendered using the view PostCreateView and has the path 'post/new/'.
+
+[post-detail](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L15)
+
+This url definition defines the url for displaying the project information. It is rendered using the view PostDetailView and has the path 'post/<int:pk>/'. It also uses the primary key of the post instance in the url.
+
+[post-update](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L16)
+
+This url definition defines the url for displaying the page to update a project. It is rendered using the view PostUpdateView and has the path 'post/<int:pk>/update'. It also uses the primary key of the post instance in the url.
+
+[post-assign](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L17)
+
+This url definition defines the url for displaying the page for a project director to approve a project and student match. It is rendered using the view PostUpdateView2 and has the path 'post/<int:pk>/assign'. It also uses the primary key of the post instance in the url.
+
+[post-complete](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L18)
+
+This url definition defines the url for displaying the page for a professor to mark their project as complete. It is rendered using the view PostUpdateView3 and has the path 'post/<int:pk>/complete'. It also uses the primary key of the post instance in the url.
+
+[post-delete](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L19)
+
+This url definition defines the url for displaying the page for a professor to delete their project. It is rendered using the view PostDeleteView and has the path 'post/<int:pk>/delete'. It also uses the primary key of the post instance in the url.
+
+[application-create](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L20)
+
+This url definition defines the url for displaying the page for students to create an application to a project. It is rendered using the view ApplicationCreateView and has the path 'post/<int:pk>/apply'. It also uses the primary key of the post instance in the url.
+
+[application-detail](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L21)
+
+This url definition defines the url for displaying the details of an application. It is rendered using the view ApplicationDetailView and has the path 'application/<int:pk>/'. It also uses the primary key of the application.project instance in the url.
+
+[application-update](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L22)
+
+This url definition defines the url for displaying the page for a students to update their application. It is rendered using the view ApplicationUpdateView and has the path 'application/<int:pk>/update'. It also uses the primary key of the application.project instance in the url.
+
+[application-status](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L23)
+
+This url definition defines the url for displaying the page for a professors to make a decision on an application. It is rendered using the view UpdateStatusView and has the path 'application/<int:pk>/status'. It also uses the primary key of the application.project instance in the url.
+
+[application-offer](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L24)
+
+This url definition defines the url for displaying the page for a students to make a decision on a project offer. It is rendered using the view UpdateOfferView and has the path 'application/<int:pk>/offer'. It also uses the primary key of the application.project instance in the url.
+
+[application-delete](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L25)
+
+This url definition defines the url for displaying the page for a students to delete their application. It is rendered using the view ApplicationDeleteView and has the path 'application/<int:pk>/delete'. It also uses the primary key of the application.project instance in the url.
+
+[projectListing-prof_projectapplication](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L26)
+
+This url definition defines the url for displaying the page containing all the applications for a professors projects. It is rendered using the view profprojectapplications and has the path 'profprojectapplications/'.
+
+[projectListing-prof_myactiveprojects](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/urls.py#L27)
+
+This url definition defines the url for displaying the page for professors current projects. It is rendered using the view profmyactiveprojects and has the path 'profactiveprojects/'.
 
 ***
-[**users/urls.py**]()
+[**users/urls.py**](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/epas/urls.py)
 
-This file contains 7 different url definitions which are listed below.
+This file contains 6 different url definitions which are listed below.
+
+[admin](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/epas/urls.py#L11)
+
+This url definition defines the url for displaying the admin view of the EPAS. It is rendered using admin.site.urls and has the path 'admin/'.
+
+[register](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/epas/urls.py#L12)
+
+This url definition defines the url for displaying the user registration page. It is rendered using the view registration_view and has the path 'register/'.
+
+[profile](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/epas/urls.py#L13)
+
+This url definition defines the url for displaying the user profile pages. It is rendered using the view profile and has the path 'profile/'.
+
+[login](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/epas/urls.py#L14)
+
+This url definition defines the url for displaying the login page. It is rendered using the view LoginView and has the path 'login/'.
+
+[logout](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/epas/urls.py#L15)
+
+This url definition defines the url for displaying the page logout page. It is rendered using the view LogoutView and has the path 'logout/'.
+
+[include('projectListing.urls')](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/epas/urls.py#L16)
+
+This url definition states to include the urls definied in projectListing/urls.py.
 
 ***
 
