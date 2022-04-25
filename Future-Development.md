@@ -43,12 +43,13 @@ Add an option to download an excel file for all project applications
 Add the option for student to upload documents when applying to projects
 
 **Propose their own project**
-Add a new view for the students to propose their own project, including a project creation form, update form. This will then be passed on to professors to Take/Ignore the project
+Add a new view for the students to propose their own project, including a project creation form, update form. This will then be passed on to professors to Take/Drop the project
 
 
 ## Corporate Account
 
 **Propose their own project**
+Add a view for corporate account to propose their own project, similarly to the student's proposal, which will include a project creation form and an update form. This will then be passed on to professor to take or not the project 
 
 ## Program Director
 A program director who is also a professor also has all the same functionalities as a regular professor. Below is just what functionality they should have on top of being a professor.
