@@ -40,8 +40,10 @@ Add an option to download an excel file for all project applications
 ## Student
 
 **Upload Additional Documents for Application**
+Add the option for student to upload documents when applying to projects
 
 **Propose their own project**
+Add a new view for the students to propose their own project, including a project creation form, update form. This will then be passed on to professors to Take/Ignore the project
 
 
 ## Corporate Account
