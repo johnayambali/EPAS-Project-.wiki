@@ -53,6 +53,7 @@ A program director who is also a professor also has all the same functionalities
 
 **Page to list all professors who you have contact directly for a project**
 
+**Allow group applications**
 
 ## Logic
 
