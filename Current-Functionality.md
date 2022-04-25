@@ -71,6 +71,14 @@ Current Code for Find Projects:
 
 ## Professor
 ### Post Project
+
+The EPAS allows professors to post their own projects. When the professor is logged into their account, they will view an Add Project button on the right hand side of their navigation bar. When they click on this link, they will be redirected to the Add Project page. The professor will be prompted to fill in a few fields for their project. If the form is valid, the project will be added to the system, and linked directly to the professor posting the project. The project will now be visible to all other users on the view project page.
+
+This function can be seen below.
+
+![Add Project1](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/AddProject/AddProject1.png)
+![Add Project2](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/AddProject/AddProject2.png)
+
 Current Code for Adding Project:
 
 * Code for adding project _form_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/forms.py#L4).
@@ -84,6 +92,18 @@ Current Code for Adding Project:
 ***
 
 ### Update Project
+
+The EPAS allows professors to update their own projects. When the professor is logged into their account, they will be able to update their project in several ways. If they visit the Posted Project page, any project that is there's will say "Edit Project". This will redirect them to the update project page. They can also click on the My Current Project page, and this will show them all of their projects. They can click on view project to see options for their project including updating it. When they click on either of the above mentioned links, they will be redirected to a page that will display them with 2 options; Delete Project or Update Project. This page can be seen below.
+
+![Add Project1](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/ProjectOptions.png)
+
+If the professor clicks on the Update Project button, they will be redirected to the update project page. The professor will be shown the form they previously filled out, with the option to modify a few fields for their project. If the form is valid, the project will be updated in the system.
+
+This function can be seen below.
+
+![Add Project2](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/UpdateProject/UpdateProject1.png)
+![Add Project2](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/UpdateProject/UpdateProject2.png)
+
 Current Code for Updating Project:
 * Code for updating project _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/post_form.html) (same HTML code as Adding Project).
 
@@ -93,6 +113,17 @@ Current Code for Updating Project:
 
 ***
 ### Delete Project
+
+The EPAS allows professors to delete their own projects. When the professor is logged into their account, they will be able to delete their projects in several ways. If they visit the Posted Project page, any project that is there's will say "Edit Project". This will redirect them to the delete project page. They can also click on the My Current Project page, and this will show them all of their projects. They can click on view project to see options for their project including deleting it. When they click on either of the above mentioned links, they will be redirected to a page that will display them with 2 options; Delete Project or Update Project. This page can be seen below.
+
+![Add Project1](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/ProjectOptions.png)
+
+If the professor clicks on the Delete Project button, they will be redirected to the delete project page. The professor will be asked to confirm that they want to delete their project. If they click confirm, the project will be deleted from EPAS and removed from all pages and remove any applications associated to it.
+
+This function can be seen below.
+
+![Add Project2](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/DeleteProject/DeleteProject.png)
+
 Current Code for Delete Project:
 * Code for deleting project _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/post_confirm_delete.html).
 
