@@ -122,7 +122,7 @@ If the professor clicks on the Delete Project button, they will be redirected to
 
 This function can be seen below.
 
-![Add Project2](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/DeleteProject/DeleteProject.png)
+![Update Project](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/DeleteProject/DeleteProject.png)
 
 Current Code for Delete Project:
 * Code for deleting project _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/post_confirm_delete.html).
@@ -133,6 +133,13 @@ Current Code for Delete Project:
 
 ***
 ### View Project Applications
+
+The EPAS allows professors to view all of the applications for their projects in one place. When the professor is logged in, they can visit the Project Applications page to view all of the applications from students for their projects. From this page the professor can also click on each application to make a decision (either to accept or reject an application). When an application has been accepted by the professor, the student still needs to make a decision on the offer, and the professor will be able to see the offer status on this page as well. 
+
+This function can be seen below.
+
+![Delete Project](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/ViewApplications/ViewApplications.png)
+
 Current Code for Viewing Project Applications:
 * Code for viewing project applications _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/prof_projectapplications.html).
 
@@ -142,6 +149,15 @@ Current Code for Viewing Project Applications:
 
 ***
 ### Approve Project Applications
+
+The EPAS allows a professor to approve(or reject) project applications for the student they want to assign to their project. If the professor is logged in, they are able to approve(or reject) a project application by visiting the Project Applications page. From here they can click on the view application link. They will be redirected to a page to view the application. From here they are then prompted to make a decision on the application. The professor can then choose to accept or reject an application. If the application is accepted, then the student will need to accept the offer. Otherwise the application will be removed from the Project Applications page.
+
+This function can be seen below.
+
+![Approve Application1](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/ApproveApplication/ApproveApplication1.png)
+
+![Approve Application2](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/ApproveApplication/ApproveApplication2.png)
+
 Current Code for Approving Project Application:
 * Code for approving project application _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/application_form.html) (same HTML code as Adding Application).
 
@@ -151,6 +167,14 @@ Current Code for Approving Project Application:
 
 ***
 ### Mark Project as Complete
+
+The EPAS allows professors to mark their projects as complete. When a professor is logged in, they can visit the My Current Projects page. If there is a student assigned to their project, they will see an option to Mark Project as Complete. By clicking on this link, they will be brought to a page to confirm that they want to mark their project as complete. Marking the project as complete means that the project is over, and will therefore be removed from the students project page.
+
+This function can be seen below.
+
+![Mark Complete1](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/MarkComplete/MarkComplete1.png)
+![Mark Complete3](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/MarkComplete/MarkComplete3.png)
+
 Current Code for Marking Project as Complete:
 * Code for marking project as complete _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/post_form.html) (same HTML code as Adding Project).
 
@@ -160,6 +184,14 @@ Current Code for Marking Project as Complete:
 
 ***
 ### View Current Projects
+
+The EPAS allows professors to view all of their current projects on one page. If the professor is logged in they can see the My Current Project page in their navigation bar. By clicking on this, the professor will be redirected to a page that displays all of the projects they have added to the EPAS that are not completed and active. If there are no projects, then they will be prompted with a message to add a project.
+
+This function can be seen below.
+
+
+![View Projects](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Professor/ViewProjects/ViewProjects.png)
+
 Current Code for View Projects:
 * Code for viewing projects _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/prof_myactiveprojects.html).
 
