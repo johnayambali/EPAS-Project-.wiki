@@ -202,6 +202,15 @@ Current Code for View Projects:
 
 ## Student
 ### Apply for project
+
+The EPAS will allow students to apply to projects. In order to apply for a project, the student must be logged in. When the student is logged in, they can go to the Posted Project page to view all projects eligible to apply to. If a student has previously applied to a project, they will not be able to apply to this project again. Any project that the student has not applied to yet will display a view project button. If the student clicks on this button they will be brought to a page to see more information about the project. This page is shown below.
+
+![Create Application1](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/CreateApplication/Apply1.png)
+
+If the student clicks on the apply button on the page shown above, they will be redirected to an application form. Here the student can add information for their application, and explain a bit about why they would like to work on the project. If the form is valid, then their applicaiton will be created, linked to the project and to the student themselves. This form can be seen below.
+
+![Create Application2](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/CreateApplication/Apply2.png)
+
 Current Code for Apply to Projects:
 * Code for applying to projects _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/application_form.html).
 
@@ -215,13 +224,13 @@ Current Code for Apply to Projects:
 
 The EPAS allows students to update their applications. When the student is logged into their account, they will be able to update their applications in several ways. If they visit the Posted Project page, any project that they have applied to will say "Edit Application". This will redirect them to the update project page. They can also click on the My Applications page, and this will show them all of their applications. They can click on view application to see options for their project including updating it. When they click on either of the above mentioned links, they will be redirected to a page that will display them with 2 options; Delete Application or Update Application. This page can be seen below.
 
-![Add Project1](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/ApplicationOptions.png)
+![Update Application1](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/ApplicationOptions.png)
 
 If the student clicks on the Update Application button, they will be redirected to the update application page. The student will be shown the form they previously filled out for their application, with the option to modify it. If the form is valid, the application will be updated in the system.
 
 This function can be seen below.
 
-![Update Project](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/UpdateApplication/UpdateApplication%20.png)
+![Update Application2](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/UpdateApplication/UpdateApplication%20.png)
 
 Current Code for Updating Project Application:
 * Code for updating application _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/application_form.html) (Same HTML for adding application).
@@ -236,13 +245,13 @@ Current Code for Updating Project Application:
 
 The EPAS allows students to delete their applications. When the student is logged into their account, they will be able to delete their applications in several ways. If they visit the Posted Project page, any project that they have applied to will say "Edit Application". This will redirect them to the delete project page. They can also click on the My Applications page, and this will show them all of their applications. They can click on view application to see options for their project including deleting it. When they click on either of the above mentioned links, they will be redirected to a page that will display them with 2 options; Delete Application or Update Application. This page can be seen below.
 
-![Add Project1](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/ApplicationOptions.png)
+![Delete Application1](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/ApplicationOptions.png)
 
 If the student clicks on the Delete Application button, they will be redirected to the delete application page. The student will be asked to confirm that they want to delete their application. If they click confirm, their application will be deleted from EPAS and removed from the professors application page.
 
 This function can be seen below.
 
-![Update Project](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/DeleteApplication/DeleteApplication.png)
+![Delete Application2](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/DeleteApplication/DeleteApplication.png)
 
 Current Code for Deleting Project Application:
 * Code for deleting application _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/application_confirm_delete.html).
@@ -260,7 +269,7 @@ The EPAS allows students to view all the applications they have on one page. If 
 This function can be seen below.
 
 
-![View Projects](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/ViewMyApplications/ViewMyApplications.png)
+![View Applications](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/ViewMyApplications/ViewMyApplications.png)
 
 Current Code for Viewing all their Applications:
 * Code for viewing all their applications _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/applications.html).
@@ -272,6 +281,20 @@ Current Code for Viewing all their Applications:
 ***
 
 ### Accept project offer
+
+The EPAS will allow students to accept a project offer. When the student is logged in, they can accept project offers by visiting the My Applications page. They can see the status of their applications on this page. Any application marked as Approved means that they have been selected for the project. They can then click on view application. This is see below.
+
+![Accept Offer1](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/AcceptOffer/AcceptOffer1.png)
+
+The student will then be shown the option to make a decision on their offer. This page is seen below.
+
+![Accept Offer2](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/AcceptOffer/AcceptOffer2.png)
+
+The student is then redirected to a page where they can either accept or reject the offer to work on the project they applied for. THis can be seen below.
+
+![Accept Offer3](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/Student/AcceptOffer/AcceptOffer3.png)
+
+
 Current Code for Accepting Project Offer:
 * Code for accepting project offer _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/application_form.html) (Same HTML for adding application).
 
@@ -302,6 +325,12 @@ Current Code for Viewing Current Projects:
 A program director who is also a professor also has all the same functionalities as a regular professor. Below is just what functionality they have on top of being a professor.
 
 ### View all Projects Waiting Approval
+
+The EPAS allows a Project Director to view all of the projects that are waiting approval. A project waits for approval once a Professor has chosen a student and the student has accepted the offer. When the Program Director is logged in, they can view the list of projects waiting approval by going to the Project Approval page. The professor can then choose which project matches they want to approve.
+
+This function can be seen below.
+![Project Approval](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/ProgramDirector/WaitingApproval/WaitingApproval.png)
+
 Current Code for Viewing Projects Waiting for Approval:
 * Code for viewing projects waiting approval _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/home_director.html).
 
@@ -312,6 +341,12 @@ Current Code for Viewing Projects Waiting for Approval:
 ***
 
 ### Approve Projects
+
+The EPAS allows a Project Director to approve a project once a Professor has chosen a student and the student has accepted the offer. When the Program Director is logged in, they can approve a project by going to the Project Approval page. The professor can then choose which project matches they want to approve. They will be brought to a page to confirm the approval. Once the project approval has been made, the student who applied will automatically be associated to the project as the student attribute. 
+
+This function can be seen below.
+![Approve Project](https://github.com/johnayambali/EPAS-Project-/blob/e7d948dd2bc3e8b9d3e79ad0535e9b21b52478d2/epas/epas/WikiScreenShots/ProgramDirector/Approve/Approve.png)
+
 Current Code for Approving Projects:
 * Code for approving projects _html_ can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/462f55fea51798a08ca01fb13195a7ce834f8aa3/epas/projectListing/templates/projectListing/post_form.html) (same HTML code as Adding Project).
 
