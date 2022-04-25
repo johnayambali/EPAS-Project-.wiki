@@ -10,6 +10,8 @@
 
 **Filter projects by course**
 
+**Filter projects by tags**
+
 ## Professor
 **View student proposed projects**
 
@@ -48,6 +50,8 @@ A program director who is also a professor also has all the same functionalities
 **Add course table**
 
 **Sort applications by project for professors**
+
+**Page to list all professors who you have contact directly for a project**
 
 
 ## Logic
