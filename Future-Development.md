@@ -50,6 +50,8 @@ A program director who is also a professor also has all the same functionalities
 
 ## Notifications
 
+The EPAS will eventually contain notifications that will be sent to all users after certain acctions occur. Below is a list of different notifications that need to be implemented sorted by user type.
+
 **Student**
 * When application decision has been made
 * When project match has been approved
