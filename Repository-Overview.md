@@ -238,38 +238,38 @@ The attributes are based on the AbstractUser type in Django.
 [Post](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/models.py#L111)
 
 A model used to represent the project instance. The current attributes are as follow:
-* title
-* description
-* date_posted
-* professor
-* student
-* desiredNumStudents
-* maxNumStudents
-* minTermLength
-* maxTermLength
-* relatedProgram
-* course
-* active
-* isApproved
-* completed
+* title               <- Title of project
+* description         <- Description of project
+* date_posted         <- Date that projected was created
+* professor           <- The professor who created the project. Associated with user model instance.
+* student             <- The student assigned to project. Associated with user model instance. Initially null until student it selected
+* desiredNumStudents  <- Number of students for project
+* maxNumStudents      <- Most students able to work on project
+* minTermLength       <- The minumum number of months the project can be worked on
+* maxTermLength       <- The max number of months the project can be worked on
+* relatedProgram      <- The program the project is associated with. Can be multiple
+* course              <- The course the project is associated with. Can be multiple
+* active              <- Whether or not the project is active
+* isApproved          <- Whether or not the project match has been approved by the program director
+* completed           <- Whether or not the project is completed
 
 [Application](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/models.py#L142)
 
 A model used to represent the student application instance. The current attributes are as follow:
-* student
-* project
-* appDetails
-* applicationStatus
-* offerStatus 
-* isApproved
+* student            <- The student associated with the application. Associated with user model instance.
+* project            <- The project associated with the application. Associated with post model instance.
+* appDetails         <- Text area for students to add application details, such as why they should be chosen for the project
+* applicationStatus  <- Whether the application is pending, approved, or was declined
+* offerStatus        <- Whether the student has ultimately accepted the offer (pending, approved, or declined)
+* isApproved         <- Whether or not the project match has been approved by the program director
 
 [MyDocuments](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/models.py#L183)
 
 A model used to represent the documents a student can upload. The current attributes are as follow:
-* student 
-* resumeFile 
-* transcriptFile 
-* linkedinURl 
+* student         <- Student that the documents are associated with. Associated with user model instance.
+* resumeFile      <- File for student's resume
+* transcriptFile  <- File for student's transcript
+* linkedinURl     <- Text field for student's LinkedIn account
 
 
 ***
