@@ -3,6 +3,7 @@
 ## All Users
 
 **Login and Account Authentication**
+Login and create account through Uottawa authentication system for secure connection and automatic role assignment
 
 **View Profile**
 
