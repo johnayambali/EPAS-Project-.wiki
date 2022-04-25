@@ -1,6 +1,9 @@
 # Future Development
 
 ## All Users
+
+**Login and Account Authentication**
+
 **View Profile**
 
 **Update Profile**
