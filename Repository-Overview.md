@@ -275,6 +275,54 @@ A model used to represent the documents a student can upload. The current attrib
 ***
 ## URLs
 
+Django uses urls.py files to store url definitions.
+
+### URLs File Location
+    └── epas                               
+        ├── epas
+        │   ├── ...
+        │   ├── urls.py                             <- URLs for user functions
+        │   └── views.py  
+        │       
+        ├── locale                                  
+        ├── projectListing
+        │   ├── ...
+        │   ├── urls.py                             <- URLs for project listing pages
+        │   └── views.py                            
+        │
+        ├── users    
+        ├── db.sqlite3                               
+        └── manage.py                               
+
+There are currently 2 urls.py files being used and they are located in the projectListing folder and the epas folder.
+
+***
+[**projectListing/urls.py**]()
+
+This file contains 19 different url definitions which are listed below.
+
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+
+***
+[**users/urls.py**]()
+
+This file contains 7 different url definitions which are listed below.
+
+***
+
 ## Templates
 See [front end](https://github.com/johnayambali/EPAS-Project-/wiki/Frontend) section of this wiki for more information on what templates in Django are.
 
