@@ -500,7 +500,7 @@ This template is used to store the HTML code for the professors projects page. W
 This template is used to store the HTML code for the professors application page. When a professor wants to view all of the applications for any of their projects, they are redirected to this page.
 
 ***
-[**users/templates**]()
+[**users/templates**](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/users/templates/)
 
 This folder contains 4 templates which are listed below.
 
