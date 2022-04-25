@@ -10,7 +10,7 @@
 * [Templates Overview](#templates)
 * [Tests Overview](#tests)
 * [Migrations Overview](#migrations)
-* [manage.py overview](#manage.py)
+* [manage.py overview](#managepy)
 
 ## Project Structure
 ------------------
