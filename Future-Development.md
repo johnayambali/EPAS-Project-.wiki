@@ -79,6 +79,7 @@ Add a view for the program director to see a list of proposed projects, and add 
 
 ## System
 **Offer Multiple Courses**
+
 The system should be able to support all project based courses. Currently, the EPAS only works with 4900, but it should be able to offer projects for all project based courses in the future.
 
 **Add course table**
