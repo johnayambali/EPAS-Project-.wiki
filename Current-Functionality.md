@@ -228,5 +228,15 @@ Code example for this logic can be found: [here](https://github.com/johnayambali
 Code example for this logic can be found: [here](https://github.com/johnayambali/EPAS-Project-/blob/af3bdb97356923846de2250bcf502b31c659daa4/epas/projectListing/views.py#L68).
 
 ## Internationalization
+Django offers a convenient way to implement internationalization in a project. Using the i18n module, strings can be targeted using `trans` as such: `{% trans "Enter targeted string here" %}`
 
+Accepted languages can be added in the settings.py file. Once strings have been targeted for translation, the following commands needs to be run in a command box:
+`py manage.py makemessages` This will add all of the targeted string to the django.po file which can then be manually translated by the developer.
+`py manage.py compilemessages` This command compiles all of the established translations.
+
+* Code for adding/editing current languages can be found here
+
+* Code for the language switching button can be found here
+
+* Code for the translation can be found here
 
