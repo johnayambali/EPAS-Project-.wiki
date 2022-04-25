@@ -1,5 +1,14 @@
 # Current Functionality
 
+## Table of Contents
+
+* [All Users](#all-users)
+* [Professors](#professor)
+* [Students](#student)
+* [Program Directors](#program-director)
+* [Logic](#logic)
+* [Internationalizaion](#internationalization)
+
 ## All Users
 ### Register
 
