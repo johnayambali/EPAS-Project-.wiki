@@ -21,6 +21,8 @@
 
 **Allow a project to be available in multiple courses**
 
+**Download excel of all applications**
+
 
 ## Student
 
@@ -44,6 +46,8 @@ A program director who is also a professor also has all the same functionalities
 **Offer Multiple Courses**
 
 **Add course table**
+
+**Sort applications by project for professors**
 
 
 ## Logic
