@@ -423,6 +423,106 @@ This url definition states to include the urls definied in projectListing/urls.p
 ## Templates
 See [front end](https://github.com/johnayambali/EPAS-Project-/wiki/Frontend) section of this wiki for more information on what templates in Django are.
 
+### Templates File Locations
+    └── epas                               
+        ├── epas    
+        ├── locale                                    
+        ├── projectListing
+        │   ├── ...
+        │   ├── templates                           <- Folder containing templates for project listing pages
+        │   └── ...
+        │
+        ├── users    
+        │   ├── migrations                         
+        │   ├── templates                           <- Folder containing templates for user functions
+        │   └── ...
+        │
+        ├── db.sqlite3                              
+        └── manage.py                               
+
+There are currently two migrations folders in EPAS. One is located in the projectListing folder and the other is located in the users folder.
+
+***
+[**projectListing/templates**](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/)
+
+This folder contains 13 templates which are listed below.
+
+[application_confirm_delete.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/application_confirm_delete.html)
+
+This template is used to store the HTML code for deleting an application. When a student wants to delete one of their applications, they are redirected to this page.
+
+[application_detail.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/application_detail.html)
+
+This template is used to store the HTML code for application details.
+
+[application_form.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/application_form.html)
+
+This template is used to store the HTML code for a new application page. When a student wants to apply for a project, they are redirected to this page.
+
+[applications.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/applications.html)
+
+This template is used to store the HTML code for the students applications page. When a student wants to view a list of their applications, they are redirected to this page.
+
+[base.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/base.html)
+
+This template is used to store the HTML code for the base of most pages. This html is rendered on every page on the site and contains the header.
+
+[home.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/home.html)
+
+This template is used to store the HTML code for the home page/view projects page. When any user wants to view a list of available projects, they are redirected to this page.
+
+[home_director.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/home_director.html)
+
+This template is used to store the HTML code for the home page for the program director, which contains a list of all the project matches that need their approval. When the program director wants to view a list of projects and applications awaiting their approval, they are redirected to this page.
+
+[myprojects.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/myprojects.html)
+
+This template is used to store the HTML code for the students project page. When a wants to see the projects that are assigned to them (that they are going to be working on this semester), they are redirected to this page.
+
+[post_confirm_delete.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/post_confirm_delete.html)
+
+This template is used to store the HTML code for deleting a project. When a professor wants to delete one of their projects, they are redirected to this page.
+
+[post_detail.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/post_detail.html)
+
+This template is used to store the HTML code for project details.
+
+[post_form.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/post_form.html)
+
+This template is used to store the HTML code for creating a new project. When a professor wants to add a new project, they are redirected to this page.
+
+[prof_myactiveprojects.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/prof_myactiveprojects.html)
+
+This template is used to store the HTML code for the professors projects page. When a professor wants to view all of their projects, they are redirected to this page.
+
+[prof_projectapplications.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/templates/projectListing/prof_projectapplications.html)
+
+This template is used to store the HTML code for the professors application page. When a professor wants to view all of the applications for any of their projects, they are redirected to this page.
+
+***
+[**users/templates**]()
+
+This folder contains 4 templates which are listed below.
+
+[login.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/users/templates/users/login.html)
+
+This template is used to store the HTML code for the login page. When users want to login, they are redirected to this page.
+
+[logout.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/users/templates/users/logout.html)
+
+This template is used to store the HTML code for the logout page. When users want to logout, they are redirected to this page.
+
+[profile.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/users/templates/users/profile.html)
+
+This template is used to store the HTML code for the profile page. When users want to view their profile, they are redirected to this page.
+
+[register.html](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/users/templates/users/register.html)
+
+This template is used to store the HTML code for the registration page. When users want to create an account, they are redirected to this page.
+
+***
+
+
 ## Tests
 See [testing](https://github.com/johnayambali/EPAS-Project-/wiki/Testing) section of this wiki for more information on how tests have been run on EPAS.
 
