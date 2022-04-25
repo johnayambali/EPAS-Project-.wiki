@@ -101,15 +101,91 @@ There are currently two views.py files in EPAS. One is located in the projectLis
 
 [**projectListing/views.py**](https://github.com/johnayambali/EPAS-Project-/blob/af3bdb97356923846de2250bcf502b31c659daa4/epas/projectListing/views.py)
 
-This views file contains a 22 view functions that are listed below.
+This views file contains a 21 view functions that are listed below.
 
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
+[home](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/views.py#L16)
+
+This view is used to display all of the currently available projects that have not been assigned to a student yet. This view makes it so that the projects rendered (for all users other than students) will only be those where the project has not yet been assigned to a student, and is therefore available to apply to. This view also makes it so that the projects rendered (for students) will display projects that they have already applied to differently than those they have not yet applied to. It then renders this information and displays it using th HTML found in projectListing/home.html.
+
+[homeDirector](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/views.py#L55)
+
+This view is used to display all of the projects that have been matched to a student but are waiting the approval of a Program Director. This view makes it so that the applications rendered will only be those where the professor has approved the student and the student has accepted the offer. It also makes sure that any project matching that has already been approved does not show up again. It then renders this information and displays it using th HTML found in projectListing/home_director.html.
+
+[profile](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/views.py#L64)
+
+Old view originally used for the profile. New one can be found in users/views.py.
+
+[myprojects](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/views.py#L67)
+
+This view is used to display the list of projects assigned to a student. So the student logged in should see all of the projects they are associated with. This view makes it so that the projects rendered will only be those associated with the student logged in, and only show projects that have not yet been completed. It then renders this information and displays it using th HTML found in projectListing/myprojects.html.
+
+[applications](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/views.py#L75)
+
+This view is used to display the list of all applications a student has. So the student logged in should see all their applications. This view makes it so that the applications rendered will only be those associated with the student logged in, and will also only display applications for projects that are not already assigned to a student. It then renders this information and displays it using th HTML found in projectListing/applications.html.
+
+[profmyactiveprojects](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/views.py#L84)
+
+This view is used to display the list of current projects for a given professor. So the professor logged in should see all of their projects. This view makes it so that the applications rendered will only be those associated with the professor logged in. It then renders this information and displays it using th HTML found in projectListing/prof_myactiveprojects.html.
+
+[profprojectapplications](https://github.com/johnayambali/EPAS-Project-/blob/6653c4e00a3737e6f4294f15dea34c1e1c25c66d/epas/projectListing/views.py#L92)
+
+This view is used to display the list of current student applications for a professors project. So the professor logged in should see all the applications. This view makes it so that the applications rendered will only be those associated with the professor logged in, and will also only display applications for projects that are not already assigned to a student. It then renders this information and displays it using th HTML found in projectListing/prof_projectapplications.html.
+
+[PostListView](https://github.com/johnayambali/EPAS-Project-/blob/40e2506cc19ad88aaea1beead9e433aeb167631b/epas/projectListing/views.py#L129)
+
+This view is used to display a list of projects. This view currently sorts the projects based on date.
+
+[PostDetailView](https://github.com/johnayambali/EPAS-Project-/blob/40e2506cc19ad88aaea1beead9e433aeb167631b/epas/projectListing/views.py#L135)
+
+This view is used to display all the attributes of the post model.
+
+[PostCreateView](https://github.com/johnayambali/EPAS-Project-/blob/40e2506cc19ad88aaea1beead9e433aeb167631b/epas/projectListing/views.py#L139)
+
+This view is used to allow students to create their projects. The professor will be brought to an CreateView template and will be able to enter the information needed for their project. The view also automatically assigns the professor attribute of the application to the User that made the request.
+
+[PostUpdateView](https://github.com/johnayambali/EPAS-Project-/blob/40e2506cc19ad88aaea1beead9e433aeb167631b/epas/projectListing/views.py#L149)
+
+This view is used to allow professors to update their projects. The professor will be brought to an UpdateView template and will be able to modify certain fields of their current projects. The view also tests that the user requesting to update the project is the same user associated with the application. This view also allows program directors to make updates to any project.
+
+[PostUpdateView2](https://github.com/johnayambali/EPAS-Project-/blob/40e2506cc19ad88aaea1beead9e433aeb167631b/epas/projectListing/views.py#L166)
+
+This view is used to allow program directors to approve a project once a student has been matched to it. The program director will be brought to an UpdateView template and will be able to modify the isApproved field of the post model. The view will then also assign the student who applied to the project.
+
+[PostUpdateView3](https://github.com/johnayambali/EPAS-Project-/blob/40e2506cc19ad88aaea1beead9e433aeb167631b/epas/projectListing/views.py#L187)
+
+This view is used to allow professors to mark their projects as complete. The professor will be brought to an UpdateView template and will be able to modify the completed field of the post model. The view also tests that the user requesting to update the project is the same user associated with the application.
+
+[PostDeleteView](https://github.com/johnayambali/EPAS-Project-/blob/40e2506cc19ad88aaea1beead9e433aeb167631b/epas/projectListing/views.py#L202)
+
+This view is used to allow students to delete a project. The professor will be brought to a DeleteView template and will be asked to confirm deletion. The view also tests that the user requesting to delete the project is the same user associated with the project.
+
+[ApplicationListView](https://github.com/johnayambali/EPAS-Project-/blob/40e2506cc19ad88aaea1beead9e433aeb167631b/epas/projectListing/views.py#L213)
+
+This view is used to display a list of applications. This view currently sorts the applications based on date.
+
+[ApplicationDetailView](https://github.com/johnayambali/EPAS-Project-/blob/40e2506cc19ad88aaea1beead9e433aeb167631b/epas/projectListing/views.py#L219)
+
+This view is used to display all the attributes of the application model.
+
+[ApplicationCreateView](https://github.com/johnayambali/EPAS-Project-/blob/40e2506cc19ad88aaea1beead9e433aeb167631b/epas/projectListing/views.py#L223)
+
+This view is used to allow students to create their applications. The student will be brought to an CreateView template and will be able to enter the information needed for their application. The view also automatically assigns the student attribute of the application to the User that made the request, and also automatically assigns the project attribute that the student is applying to.
+
+[ApplicationUpdateView](https://github.com/johnayambali/EPAS-Project-/blob/40e2506cc19ad88aaea1beead9e433aeb167631b/epas/projectListing/views.py#L233)
+
+This view is used to allow students to update their applications. The student will be brought to an UpdateView template and will be able to modify their current application. The view also tests that the user requesting to update the application is the same user associated with the application.
+
+[ApplicationDeleteView](https://github.com/johnayambali/EPAS-Project-/blob/af3bdb97356923846de2250bcf502b31c659daa4/epas/projectListing/views.py#L247)
+
+This view is used to allow students to delete an application. The student will be brought to a DeleteView template and will be asked to confirm deletion. The view also tests that the user requesting to delete the application is the same user associated with the application.
+
+[UpdateStatusView](https://github.com/johnayambali/EPAS-Project-/blob/af3bdb97356923846de2250bcf502b31c659daa4/epas/projectListing/views.py#L272)
+
+This view is used to allow professors to either approve or disapprove a project application. The professor is shown the Application form with just the applicationStatus field to fill in. The view also tests that the form is valid and that the user performing this action has the user type Professor.
+
+[UpdateOfferView](https://github.com/johnayambali/EPAS-Project-/blob/af3bdb97356923846de2250bcf502b31c659daa4/epas/projectListing/views.py#L286)
+
+This view is used to allow students to either accept or decline an offer for their project application. The student is shown the Application form with just the offerStatus field to fill in. The view also tests that the form is valid and that the user performing this action has the user type Student.
 
 ***
 
